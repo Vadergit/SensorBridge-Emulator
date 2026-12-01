@@ -10,6 +10,10 @@ A development project for simulating an untrimmed resistive pressure-sensor brid
 
 After enabling GitHub Pages (Settings → Pages → Deploy from branch → main / root), the application can run on the URL above via HTTPS. You can try all parameters immediately with **Demo mode**, without hardware.
 
+## Hardwareentwicklung Rev D.1 – Temperatur und Worst-Case
+
+Der [Hardwareentwurf Rev D.1](docs/TEMPERATURE_HARDWARE_REV_D.md) liegt im Main-Branch. Geplant sind externe PTC/NTC- und Diodenspannungssimulation, zwei TMP117 zur PCB-Temperaturmessung, ein 16-Bit-DAC mit nominalem 0–2.5-V-Bereich sowie SSC-spezifische Grenztests für ELMOS und Renesas ZSC31050. Die bestehende PTC-Brückenschaltung bleibt erhalten. **Konzept, keine implementierte oder validierte Hardwarefunktion; keine Fertigungsfreigabe.**
+
 ## Einstellauflösung nach Sensorparametern (v0.9)
 
 Die Emulation zeigt jetzt direkt unter Druck- und Temperaturvorgabe eine **sensorbezogene Schritt-Tabelle**, statt den AD5270-Kanälen die vermeintlich erreichbaren Druckwerte zuzuordnen. Alle Einträge aktualisieren sich, sobald Hub, Temperatur, Offset, Gain oder Spanne geändert werden.
