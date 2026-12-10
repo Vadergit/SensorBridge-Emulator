@@ -1,5 +1,7 @@
 # Rev D – Erweiterung der Temperatursimulation (Entwurf)
 
+> **Rev E (10.12.2026):** [Neues Hardwarekonzept](HARDWARE_REV_E.md) hat Vorrang. DAC und galvanische Trennung sind gestrichen. Historische Angaben zu diesen Baugruppen sind keine aktuellen Anforderungen. Externer TEMP-Widerstand ist unabhängig, passiv und zweipolig trennbar.
+
 > **Aktualisierung 10.12.2026:** Historischer Rev-D.1-Entwurf; [Ziel-Datenblatt](SPEC_SHEET.md) und [Anforderungen](REQUIREMENTS.md) haben Vorrang. Der bisher gemeinsam genutzte 5.9–25.9-kΩ-Zweig reicht nicht aus: unabhängiger externer Pt1000-/NTC-/PTC-Pasten-Ausgang und eigener Parallelzweig für +3000 ppm/K der gesamten Brücke erforderlich. Keine Fertigungsfreigabe.
 
 **Status: Konzept, nicht zur PCB-Fertigung freigegeben.** Bestehende Brücken- und Isolationsarchitektur bleibt erhalten. Die tatsächliche Hardware, Firmware und Pinbelegung sind noch zu validieren. Entwicklungsentwurf im Main-Branch; keine Hardwarefreigabe.

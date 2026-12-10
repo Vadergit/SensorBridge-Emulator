@@ -27,12 +27,12 @@ Programmierbare elektrische Nachbildung ungetrimmter resistiver Drucksensoren f�
 | Parallelzweig | Vollständig zu-/abschaltbar; Sollwert automatisch berechnen |
 | Externer Temperaturabgriff | Eigenständiger, möglichst potentialfreier Widerstandsausgang; unabhängig von Drucksignal und Brückenimpedanz |
 | Pflichtprofile extern | Pt1000 (IEC 60751), NTC (R25/Beta, optional Steinhart-Hart), PTC-Dickschichtpaste (R25/TK1/TK2 und individuelle Kennlinien) |
-| Weitere Profile | Pt100 optional; Rohwiderstand, eigene Messpunkte/CSV, Diodenspannung und Rohspannung |
+| Weitere Profile | Pt100 optional; Rohwiderstand, eigene Messpunkte/CSV |
 | Externer Widerstandsbereich | Vorschlag 50 Ω–500 kΩ; mehrbereichig, nicht jedes beliebige NTC-Profil abgedeckt |
 | Pt1000-Stellschritt | Ziel ≤0.1 Ω |
 | Externe Temperaturgenauigkeit | Vorschlag ±0.1 °C; separat nachzuweisen, nicht aus Stellschritt ableitbar |
-| Externe Spannung | Optional nominal 0–2.5 V, 16-Bit-DAC; SSC-Grenzen und Last beachten; keine vollständige Dioden-I/V-Emulation |
-| Anschlüsse | EXC+, EXC−, SIG+, SIG−, TEMP, TEMP_REF, SVDD; ggf. SGND separat je nach SSC-Adapter |
+| Aktive Spannungsausgabe / DAC | **Nein – gestrichen.** Rein resistive Nachbildung; keine Diodenspannungssimulation. |
+| Anschlüsse | EXC+, EXC−, SIG+, SIG−, TEMP+, TEMP−, expliziter GND/SVSS-Bezug; SSC-Adapter separat |
 
 ## 3. Berechnung der Gesamtbrücke
 
@@ -62,16 +62,16 @@ Der Parallelzweig benötigt eine nichtlineare Sollkennlinie, um die lineare Gesa
 | Separater Parallelzweig | ca. 4.5–100 kΩ; bei Rintern = 20 kΩ für Rges = 4–13 kΩ genau 5–37.143 kΩ nötig |
 | Stellnetzwerke | Präzisionswiderstände, AD5270 oder alternative mehrstufige Netzwerke; Grob/Mittel/Fein neu dimensionieren |
 | Externer Temperaturwiderstand | Eigenes mehrbereichiges Netzwerk, unabhängig vom Brücken-Parallelzweig |
-| Temperaturspannung | DAC80501 als Kandidat |
+| Aktive Spannungsausgabe | Nicht vorgesehen |
 | PCB-Temperatur | 2 × TMP117 zur Eigenüberwachung und späteren Korrektur |
 | Rückmessung | Spannung, Strom, Widerstand; kalibrierte Soll-/Ist-Verifikation |
-| Steuerung | ESP32-C3, BLE, Web-App, galvanische Trennung |
+| Steuerung | ESP32-C3, BLE, Web-App; gemeinsame Masse, **keine galvanische Trennung** |
 | Schutz | Sichere Relaiszustände bei Reset, SSC-spezifische Grenzwerte, keine SPI-Störungen während Messfenstern |
 
 ## 5. Software und Abnahme
 
 Sensorprofile, Druck-/Temperaturkennlinien, Eckpunkte, JSON/CSV, Soll-/Ist-Anzeige, automatische Stellwertberechnung, Diagnose, geplante Anbindung an SSC-Kalibriersoftware (ELMOS E703.11, Renesas ZSC31050 und weitere). Druck, Offset, Signalhub und externe Temperatur sollen möglichst unabhängig einstellbar sein; physikalisch nicht erreichbare Kombinationen klar melden.
 
-Siehe [Anforderungen und Abnahmekriterien](REQUIREMENTS.md).
+Siehe [Anforderungen und Abnahmekriterien](REQUIREMENTS.md), [Hardwarekonzept Rev E](HARDWARE_REV_E.md) und [Rev-E-Bauteilliste](../hardware/BOM_REV_E.csv).
 
 **Status:** Mathematische Web-Simulation vorhanden; BLE-Prototyp. Analoge Hardware, Auflösung, Genauigkeit, Widerstandsbereiche und kombinierte Betriebspunkte nicht verifiziert. Schaltplan, SPICE, Prototyp und Kalibrierung erforderlich. Ältere Schaltungswerte in [Rev C](CONCEPT.md) und [Rev D.1](TEMPERATURE_HARDWARE_REV_D.md) sind historische Entwürfe, keine Erfüllungsnachweise.

@@ -1,0 +1,33 @@
+Baugruppe,Referenz,Anzahl,Komponente,Wert oder Kandidat,Funktion,Status
+Steuerung,MOD1,1,ESP32-C3 SuperMini,3.3V,Web Bluetooth und SPI/I2C Steuerung,Kandidat
+Bruecke,R1-R4,4,Praezisionswiderstand,100k 0.01% niedriger TK,Grundwiderstand pro Arm,Entwurf
+Bruecke,RG1-RG4,4,Praezisionswiderstand,3.3k,Serien-R Grob,Entwurf
+Bruecke,RM1-RM4,4,Praezisionswiderstand,20k,Serien-R Mittel,Entwurf
+Bruecke,RF1-RF4,4,Praezisionswiderstand,330k,Serien-R Fein,Entwurf
+Bruecke,RUF1-RUF4,4,Praezisionswiderstand,4.53M,Serien-R Ultra-Fein,Leckstrom pruefen
+Bruecke,U1-U16,16,AD5270-100k,10 Bit,Vier Stellzweige pro Arm,Entwurf
+Parallelzweig,U17,1,AD5270-100k,10 Bit,PTC Grobstellung,Entwurf
+Parallelzweig,RP0,1,Praezisionswiderstand,4.42k,Serien-R Mindestwert,Entwurf
+Parallelzweig,RP1-RP7,7,Praezisionswiderstaende,1/2/4/8/16/32/64 Ohm,Feinabgleich,Entwurf
+Parallelzweig,KP1-KP7,7,Signalrelais,Bypass,Feinwiderstand waehlen,Kontakt pruefen
+Parallelzweig,KP,1,DPDT Signalrelais,2-polig,Parallelpfad trennen,Kontakt pruefen
+Extern TEMP,RT0-RT22,23,Praezisionswiderstandsstufen,0.1 Ohm x 2^n,Passive Widerstandskette,Einzelwerte kalibrieren
+Extern TEMP,KT0-KT22,23,Mess- oder Reedrelais,Bypass,Temperaturwiderstand waehlen,Kontakt und Leckstrom pruefen
+Extern TEMP,KT,1,DPDT Signalrelais,2-polig,Temperaturanschluss trennen,Entwurf
+Schutz,KB1-KB2,2,DPDT Signalrelais,2-polig,Brueckenport bei Fehler trennen,Kontakt-EMK pruefen
+Messung,UADC,1,ADS1262,32 Bit Delta-Sigma,Differenzspannung und Speisung rueckmessen,Kandidat
+Messung,UT1-UT2,2,TMP117,I2C,PCB Temperaturueberwachung,Kandidat
+Messung,RSH,1,Praezisionsshunt,10 Ohm,Strommessung im Kalibriermodus,Kandidat
+Messung,KSH,1,Signalrelais,Bypass,Shunt im Normalbetrieb umgehen,Kandidat
+Messung,AFE-MUX,TBD,Puffer Teiler Schalter,offen,ADC Schutz und Common-Mode Anpassung,Dimensionieren
+Steuerung,UCS1-UCS2,2,74HC154,4-zu-16 Decoder,Chip Select der Rheostaten,Kandidat
+Steuerung,UDRV,5,TPIC6B595,8 Kanaele,Relaissteuerung,Anzahl und Treiber nach Spulenwahl
+Versorgung,UANA,1,Nichtisolierter Buck-Boost + Filter,ca. 5.2V,AD5270 Versorgung,Headroom und Ripple pruefen
+Versorgung,UDIG,1,LDO,3.3V,Logikversorgung,Modulversorgung beachten
+Versorgung,ULEVEL,TBD,Pegelwandler,3.3V zu Analoglogik,SPI Pegel falls erforderlich,VIH VIL pruefen
+Versorgung,C R D,TBD,Abblockung Schutz Freilauf,gem. Datenblatt,Versorgung und Relaisbetrieb,Dimensionieren
+Anschluss,JBR,1,Steckverbinder,EXC+ EXC- SIG+ SIG-,SSC Bruecke,Pinout pruefen
+Anschluss,JT,1,Steckverbinder,TEMP+ TEMP-,Passiver Temperaturwiderstand,Pinout pruefen
+Anschluss,JREF,1,Steckverbinder,GND/SVSS,Expliziter gemeinsamer Bezug,Nicht automatisch EXC-
+Anschluss,JUSB,1,USB-C,5V,Steuerungsspeisung,Strombudget pruefen
+Messung,TP,Jumper,Kelvin Pads und Trennstellen,offen,Referenzkalibrierung,Layout pruefen

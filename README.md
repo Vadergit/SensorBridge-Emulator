@@ -1,6 +1,8 @@
 # SensorBridge Emulator
 
-## Aktuelle Zielspezifikation – 10.12.2026
+## Aktuelle Zielspezifikation – Rev E (10.12.2026)
+
+**Rev E: kein DAC, keine galvanische Trennung.** [Vollständiges Hardwarekonzept Rev E](docs/HARDWARE_REV_E.md) · [Rev-E-Bauteilliste](hardware/BOM_REV_E.csv). Alle nachfolgenden älteren Rev-C/D-Schaltungs- und BOM-Angaben sind historisch, nicht massgebend.
 
 **Massgebend:** [Technisches Ziel-Datenblatt](docs/SPEC_SHEET.md) · [Anforderungen und Abnahmekriterien](docs/REQUIREMENTS.md).
 
