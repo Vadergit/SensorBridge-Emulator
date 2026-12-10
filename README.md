@@ -1,5 +1,7 @@
 # SensorBridge Emulator
 
+> **Optimierung Rev E.1:** [Konzept](docs/HARDWARE_REV_E1.md) · [BOM](hardware/BOM_REV_E1.csv). 8 statt 35 Relais als Kandidat; numerisches Idealmodell geprüft, AD5270-Strom/Leckstrom und TEMP-Bereich noch offen. Nicht bestellfreigegeben.
+
 ## Aktuelle Zielspezifikation – Rev E (10.12.2026)
 
 **Rev E: kein DAC, keine galvanische Trennung.** [Vollständiges Hardwarekonzept Rev E](docs/HARDWARE_REV_E.md) · [Rev-E-Bauteilliste](hardware/BOM_REV_E.csv). Alle nachfolgenden älteren Rev-C/D-Schaltungs- und BOM-Angaben sind historisch, nicht massgebend.

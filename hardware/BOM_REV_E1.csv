@@ -1,0 +1,27 @@
+Baugruppe,Anzahl,Komponente,Wert/Funktion
+Bruecke,10,AD5270-100k,4 Grob + 2 Mittel + 2 Fein + 2 Ultra-Fein
+Bruecke,4,Praezisionswiderstand,100k Basis
+Bruecke,4,Praezisionswiderstand,2.7k Grob
+Bruecke,2,Praezisionswiderstand,15k Mittel
+Bruecke,2,Praezisionswiderstand,270k Fein
+Bruecke,2,Praezisionswiderstand,4.53M Ultra-Fein
+Parallel,1,AD5270-100k,Grob
+Parallel,1,AD5270-20k,Fein
+Parallel,3,Praezisionswiderstand,2.7k / 2.2k / 10k
+Parallel,1,DPDT Relais,Trennung
+TEMP low,3,AD5270-20k,3 Stellzweige
+TEMP low,4,Praezisionswiderstand,2.7k Basis / 330R / 2.2k / 39k
+TEMP high,1,AD5270-100k,Grob
+TEMP high,1,AD5270-20k,Fein
+TEMP high,6,Praezisionswiderstand,100R / 2.2k / 10k / 82k / 164k / 328k
+TEMP high,3,Signalrelais,Bank Bypass
+TEMP,2,DPDT Relais,Bereich und Ausgangstrennung
+Schutz,2,DPDT Relais,EXC und SIG Porttrennung
+Messung,1,ADS1262,Kandidat Rueckmessung
+Messung,2,TMP117,PCB Temperatur
+Messung,optional,Relais + Shunt,Kalibriermodus
+Steuerung,1,ESP32-C3,USB und BLE
+Steuerung,2,74HC154,Kandidaten CS Decoder
+Steuerung,TBD,Relais Treiber,Pegel und Spulenlast pruefen
+Versorgung,TBD,nichtisolierte Regler,3.3V und passende Analograils
+Peripherie,TBD,Schutz Puffer Abblockung Anschluesse,Keine bestellfertige BOM

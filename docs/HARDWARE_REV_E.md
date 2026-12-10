@@ -1,5 +1,7 @@
 # SensorBridge Emulator – Hardwarekonzept Rev E
 
+> **Optimierung Rev E.1:** [Konzept](HARDWARE_REV_E1.md) · [BOM](../hardware/BOM_REV_E1.csv). 8 statt 35 Relais als Kandidat; numerisches Idealmodell geprüft, AD5270-Strom/Leckstrom und TEMP-Bereich noch offen. Nicht bestellfreigegeben.
+
 **10.12.2026 · Architektur- und Dimensionierungsentwurf · keine Fertigungsfreigabe**
 
 Massgebend: [Spec Sheet](SPEC_SHEET.md), [Anforderungen](REQUIREMENTS.md), [Rev-E-Bauteilliste](../hardware/BOM_REV_E.csv). Rev C/D und deren BOM sind historische Entwürfe. Keine galvanische Trennung und kein DAC; keine aktive Spannungs-/Diodensimulation. Das Gerät bildet reale, vom SSC gespeiste Widerstandsnetzwerke nach.
