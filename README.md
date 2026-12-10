@@ -1,5 +1,14 @@
 # SensorBridge Emulator
 
+## Aktuelle Zielspezifikation – 10.12.2026
+
+**Massgebend:** [Technisches Ziel-Datenblatt](docs/SPEC_SHEET.md) · [Anforderungen und Abnahmekriterien](docs/REQUIREMENTS.md).
+
+- Gesamtimpedanz **4–13 kΩ mit und ohne aktivem Parallelzweig**.
+- −40 bis +125 °C, Standard-TK **+3000 ppm/K der Gesamtbrücke**, nicht nur des Parallelwiderstands.
+- Separater, unabhängiger externer Temperaturwiderstand für Pt1000, NTC und PTC-Dickschichtpasten; eigene Kennlinien.
+- Neue Widerstandsbereiche und analoge Genauigkeiten sind Entwicklungsziele; bestehende Web-App, Firmware, BOM und Rev-C/D-Entwürfe erfüllen diese noch nicht nachweislich.
+
 **Programmable Wheatstone Bridge Emulator for Sensor Calibration and Testing**
 
 A development project for simulating an untrimmed resistive pressure-sensor bridge, with adjustable offset, sensitivity, temperature effects and reproducible test profiles. The intended user interface is a **Web Bluetooth** application for Chrome and Edge, with future integration into a manufacturer-independent SSC calibration platform.

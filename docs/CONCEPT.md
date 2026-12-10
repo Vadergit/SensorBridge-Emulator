@@ -1,5 +1,7 @@
 # Hardwarekonzept · SensorBridge Emulator
 
+> **Aktualisierung 10.12.2026:** Historischer Rev-C-Schaltungsentwurf. Massgebend sind [Ziel-Datenblatt](SPEC_SHEET.md) und [Anforderungen](REQUIREMENTS.md): 4–13 kΩ Gesamtimpedanz mit/ohne Parallelzweig, TK der Gesamtbrücke, unabhängiger externer Temperaturwiderstand. Die 10-kΩ-Grundbrücke und bisherigen Shunts sind neu zu dimensionieren.
+
 **Status:** Rev C concept, not an electrically validated schematic. The last EasyEDA import had incorrect/incomplete footprint mappings; do not use it as production data.
 
 ## Goal

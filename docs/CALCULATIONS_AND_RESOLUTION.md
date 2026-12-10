@@ -1,5 +1,7 @@
 # Formeln, Schrittrechnung und theoretische Auflösung
 
+> **Aktualisierung 10.12.2026:** Die folgenden Berechnungen beziehen sich auf die bisherige Schaltung und Software. Neue Ziele siehe [SPEC_SHEET.md](SPEC_SHEET.md). TK der Gesamtbrücke ist vom TK eines einzelnen Parallelwiderstands zu unterscheiden; neue Sollwertberechnung und Hardwarebereiche noch nicht implementiert.
+
 **Stand: v0.8 · SensorBridge Emulator · mathematische Simulation / nicht validierte Hardware**
 
 Die Webanwendung bietet unter **Berechnungen & Auflösung** zwei Spalten: links die allgemeine mathematische Formel und rechts die Rechnung mit den aktuell eingestellten Werten. Die Parameter werden bei jedem Setpoint-Wechsel neu berechnet.

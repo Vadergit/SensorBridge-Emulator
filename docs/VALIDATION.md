@@ -1,5 +1,7 @@
 # Validation and safety checklist
 
+> **Aktualisierung 10.12.2026:** Die ergänzende verbindliche Testmatrix befindet sich in [Anforderungen und Abnahmekriterien](REQUIREMENTS.md). Insbesondere 4–13 kΩ mit und ohne Parallelzweig, Gesamtbrücken-TK und unabhängigen externen Temperaturabgriff nachweisen. Bestehende Prüfungen bleiben ergänzend gültig.
+
 **STOP: Hardware has not been built or validated.** Previous EasyEDA drafts had failed footprint attribution on conversion to PCB. The github app should not be taken as evidence that those errors are resolved.
 
 ## Before ordering any PCB
